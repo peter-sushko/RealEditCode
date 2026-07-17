@@ -1,0 +1,12 @@
+torch
+torchvision
+diffusers
+transformers
+accelerate
+pillow
+numpy
+pandas
+tqdm
+scikit-learn
+timm
+git+https://github.com/openai/CLIP.git

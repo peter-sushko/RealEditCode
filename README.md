@@ -11,6 +11,12 @@ Dataset, code, and model. For more information, read our [paper](https://arxiv.o
 You can access our dataset on [Huggingface](https://huggingface.co/datasets/peter-sushko/RealEdit). We provide a training set of 48,002 editing requests with 1-5 ground truth outputs and a test set of 9,337 editing requests with 1 manually verified ground truth output. 
 
 ## Model
+### Setup
+Install dependencies with:
+```
+pip install -r requirements.txt
+```
+
 ### Inference
 Our model checkpoint is available on [Huggingface](https://huggingface.co/peter-sushko/RealEdit).  
 
